@@ -1,7 +1,7 @@
 # Generative AI Data Administration
 
 This repository contains work on data preprocessing and cleaning for a laptop dataset.  
-The data was publicly available on [Kaggle](https://www.kaggle.com) and is fair to use for analysis.
+The data was publicly available on [Kaggle](https://www.kaggle.com) under the **CC BY 4.0 license**. No proprietary data was used.
 
 ---
 
